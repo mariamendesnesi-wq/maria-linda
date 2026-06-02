@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável - Conexão Campo-Cidade</title>
+    <!-- Ícones externos para acessibilidade e navegação -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BARRA DE ACESSIBILIDADE (Fixa no topo para leitores e controle do usuário) -->
+    <section class="accessibility-bar" aria-label="Controles de Acessibilidade">
+        <div class="container accessibility-container">
+            <a href="#main-content" class="skip-link">Ir para o conteúdo principal</a>
+            <div class="accessibility-buttons">
+                <button id="btn-contrast" class="acc-btn" title="Alternar Alto Contraste" aria-pressed="false">
+                    <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i> Alto Contraste
+                </button>
+                <button id="btn-font-increase" class="acc-btn" title="Aumentar tamanho do texto">
+                    <i class="fa-solid fa-font" aria-hidden="true"></i>+ Aumentar Fonte
+                </button>
+                <button id="btn-font-decrease" class="acc-btn" title="Diminuir tamanho do texto">
+                    <i class="fa-solid fa-font" aria-hidden="true"></i>- Diminuir Fonte
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CABEÇALHO / NAVEGAÇÃO -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-text">Semeando<b>Amanhã</b></span>
+            </div>
+            <nav class="main-nav" aria-label="Menu Principal">
+                <ul>
+                    <li><a href="#problema">O Desafio</a></li>
+                    <li><a href="#solucao">Inovação</a></li>
+                    <li><a href="#conexao">Campo & Cidade</a></li>
+                    <li><a href="#dados">Impacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        
+        <!-- SEÇÃO HERO (Abertura Emocional) -->
+        <section class="hero-section" aria-label="Abertura da página">
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <span class="hero-tag">Conceito Agrinho 2026</span>
+                    <h1>O equilíbrio que alimenta o mundo e protege a terra</h1>
+                    <p>A tecnologia do futuro se une à sabedoria do campo. Descubra como a conexão entre produtores rurais e a cidade transforma a nossa mesa e garante a vida no planeta.</p>
+                    <div class="hero-actions">
+                        <a href="#conexao" class="btn btn-primary">Conhecer o Projeto</a>
+                        <a href="#solucao" class="btn btn-secondary">Tecnologia Verde</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO PROBLEMA (O Desafio Comum) -->
+        <section id="problema" class="problem-section" aria-labelledby="title-problema">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 id="title-problema">O Grande Desafio de Nossa Era</h2>
+                    <p>Como alimentar uma população em constante crescimento urbano sem esgotar as riquezas naturais do nosso solo e das nossas florestas?</p>
+                </div>
+                <div class="problem-grid reveal">
+                    <div class="problem-card">
+                        <i class="fa-solid fa-cloud-sun-rain card-icon" aria-hidden="true"></i>
+                        <h3>Mudanças Climáticas</h3>
+                        <p>Eventos extremos ameaçam a segurança alimentar nas cidades e a estabilidade financeira das famílias produtoras no campo.</p>
+                    </div>
+                    <div class="problem-card">
+                        <i class="fa-solid fa-city card-icon" aria-hidden="true"></i>
+                        <h3>Distanciamento Cultural</h3>
+                        <p>Quem vive nos grandes centros urbanos muitas vezes desconhece a origem do próprio alimento e o esforço do trabalhador rural.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO SOLUÇÃO (Renderizada Dinamicamente via JS - Sistema de Abas) -->
+        <section id="solucao" class="solution-section" aria-labelledby="title-solucao">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 id="title-solucao">A Ciência a Serviço da Natureza</h2>
+                    <p>Conheça os pilares da agricultura forte e sustentável. Clique nas abas abaixo para explorar nossas soluções inovadoras.</p>
+                </div>
+                
+                <!-- Abas de Navegação (Acessibilidade via ARIA) -->
+                <div class="tabs-container reveal" role="tablist" aria-label="Soluções Tecnológicas">
+                    <!-- Gerado dinamicamente pelo script.js -->
+                </div>
+                
+                <!-- Conteúdo das Abas -->
+                <div id="tabs-content-placeholder" class="tabs-content reveal">
+                    <!-- Gerado dinamicamente pelo script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CONEXÃO CAMPO-CIDADE (Inspirado no Agrinho) -->
+        <section id="conexao" class="connection-section" aria-labelledby="title-conexao">
+            <div class="container connection-container">
+                <div class="connection-image reveal">
+                    <!-- Ilustração conceitual: Mãos humanas, terra e conexões digitais -->
+                    <div class="placeholder-img visual-anchor">
+                        <i class="fa-solid fa-hands-holding-child" aria-hidden="true"></i>
+                        <span>Educação e Consciência Social</span>
+                    </div>
+                </div>
+                <div class="connection-content reveal">
+                    <h2 id="title-conexao">Do Solo Paranaense para o Prato da Cidade</h2>
+                    <p>O Programa Agrinho nos ensina que o campo e a cidade não são espaços distantes, mas sim engrenagens do mesmo ecossistema vivo. Quando o campo produz com inteligência biológica, a cidade consome saúde.</p>
+                    <ul class="benefit-list">
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i> <b>Cadeia Curta:</b> Alimentos frescos que geram renda direta para a agricultura familiar.</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i> <b>Educação nas Escolas:</b> Crianças urbanas aprendendo o valor da conservação ambiental.</li>
+                        <li><i class="fa-solid fa-check" aria-hidden="true"></i> <b>Certificação Verde:</b> Rastreabilidade total da fazenda até o supermercado.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO GALERIA (Renderizada via JS) -->
+        <section class="gallery-section" aria-labelledby="title-galeria">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 id="title-galeria">Nossa Terra em Foco</h2>
+                    <p>O equilíbrio perfeito registrado através do olhar de produtores e estudantes participantes das feiras ecológicas.</p>
+                </div>
+                <div id="gallery-grid" class="gallery-grid reveal">
+                    <!-- Gerado dinamicamente pelo script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DADOS E CURIOSIDADES (Renderizada via JS) -->
+        <section id="dados" class="data-section" aria-labelledby="title-dados">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 id="title-dados">O Impacto em Números Reais</h2>
+                    <p>A sustentabilidade prática não vive apenas de belos discursos, mas sim de dados validados e conquistas coletivas.</p>
+                </div>
+                <div id="counters-grid" class="counters-grid reveal">
+                    <!-- Gerado dinamicamente pelo script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DEPOIMENTO (Carrossel Interativo) -->
+        <section class="testimonial-section" aria-label="Depoimentos e relatos de impacto">
+            <div class="container">
+                <div class="carousel-container reveal">
+                    <div id="carousel-track" class="carousel-track" role="region" aria-live="polite">
+                        <!-- Gerado dinamicamente pelo script.js -->
+                    </div>
+                    <div class="carousel-controls">
+                        <button id="prev-testimonial" class="carousel-nav-btn" aria-label="Depoimento anterior">
+                            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                        </button>
+                        <button id="next-testimonial" class="carousel-nav-btn" aria-label="Próximo depoimento">
+                            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CTA (Chamada Final para Ação) -->
+        <section class="cta-section" aria-labelledby="title-cta">
+            <div class="container cta-container reveal">
+                <h2 id="title-cta">Pronto para fazer parte dessa colheita sustentável?</h2>
+                <p>Seja você um educador, estudante, produtor rural ou cidadão urbano, sua voz e suas escolhas moldam o amanhã. Inscreva-se para receber materiais educativos.</p>
